@@ -1,0 +1,128 @@
+{
+  "SYSTEM_NAME": "نظام إدارة الموارد البشرية",
+  "LOGIN": {
+    "TITLE": "تسجيل الدخول",
+    "SUBTITLE": "أدخل بيانات الاعتماد الخاصة بك للوصول إلى البوابة",
+    "USERNAME": "اسم المستخدم",
+    "PASSWORD": "كلمة المرور",
+    "SUBMIT": "تسجيل الدخول",
+    "REQUIRED_USERNAME": "اسم المستخدم مطلوب.",
+    "REQUIRED_PASSWORD": "كلمة المرور مطلوبة.",
+    "INVALID_CREDENTIALS": "اسم المستخدم أو كلمة المرور غير صالحة.",
+    "ADMIN_MOCK": "اسم المستخدم: admin | كلمة المرور: admin"
+  },
+  "NAVBAR": {
+    "LOGOUT": "تسجيل الخروج",
+    "WELCOME": "مرحباً، "
+  },
+  "SIDEBAR": {
+    "EMPLOYEES": "الموظفين",
+    "LEAVES": "أنواع الأجازات",
+    "QUALIFICATIONS": "المؤهلات"
+  },
+  "EMPLOYEE": {
+    "ADD_EMPLOYEE": "إضافة موظف جديد",
+    "LIST_TITLE": "قائمة الموظفين",
+    "ADD_TITLE": "إضافة موظف جديد",
+    "EDIT_TITLE": "تعديل بيانات الموظف",
+    "DETAILS_TITLE": "تفاصيل الموظف",
+    "NUMBER": "رقم الموظف",
+    "NAME": "اسم الموظف",
+    "BIRTH_DATE": "تاريخ الميلاد",
+    "QUALIFICATION": "المؤهل الدراسي",
+    "TOTAL_LEAVE_DAYS": "إجمالي أيام الأجازات",
+    "ACTIONS": "الإجراءات",
+    "VIEW": "عرض التفاصيل",
+    "EDIT": "تعديل",
+    "DELETE": "حذف",
+    "MANAGE_LEAVES": "إدارة الأجازات",
+    "PRINT": "طباعة",
+    "SEARCH_NAME_PLACEHOLDER": "بحث بالاسم...",
+    "SEARCH_NUMBER_PLACEHOLDER": "بحث برقم الموظف...",
+    "CONFIRM_DELETE_TITLE": "هل أنت متأكد؟",
+    "CONFIRM_DELETE_TEXT": "حذف هذا الموظف سيؤدي لحذف كافة إجازاته بشكل نهائي!",
+    "CONFIRM_DELETE_YES": "نعم، احذف!",
+    "CONFIRM_DELETE_NO": "إلغاء",
+    "DELETED_SUCCESS": "تم حذف الموظف بنجاح.",
+    "CREATED_SUCCESS": "تم إضافة الموظف بنجاح.",
+    "UPDATED_SUCCESS": "تم تحديث بيانات الموظف بنجاح.",
+    "FORM": {
+      "NUMBER_REQUIRED": "رقم الموظف مطلوب.",
+      "NAME_REQUIRED": "اسم الموظف مطلوب.",
+      "BIRTH_DATE_REQUIRED": "تاريخ الميلاد مطلوب.",
+      "QUALIFICATION_REQUIRED": "المؤهل الدراسي مطلوب.",
+      "DUPLICATE_NUMBER": "رقم الموظف موجود بالفعل ولا يمكن تكراره.",
+      "DUPLICATE_NAME": "اسم الموظف موجود بالفعل ولا يمكن تكراره."
+    }
+  },
+  "LEAVE": {
+    "DIALOG_TITLE": "إدارة الأجازات",
+    "EMPLOYEE": "الموظف",
+    "LEAVE_TYPE": "نوع الأجازة",
+    "START_DATE": "تاريخ البدء",
+    "DURATION": "المدة (بالأيام)",
+    "DURATION_PLACEHOLDER": "أيام",
+    "ADD": "إضافة أجازة",
+    "DELETE": "حذف الأجازة",
+    "EMPTY": "لا توجد إجازات مسجلة لهذا الموظف.",
+    "CONFIRM_DELETE_TEXT": "هل أنت متأكد من حذف هذه الأجازة؟",
+    "DELETED_SUCCESS": "تم حذف الأجازة بنجاح.",
+    "CREATED_SUCCESS": "تم إضافة الأجازة بنجاح.",
+    "SELECT_LEAVE_TYPE": "اختر نوع الأجازة",
+    "VALIDATION": {
+      "TYPE_REQUIRED": "نوع الأجازة مطلوب.",
+      "START_DATE_REQUIRED": "تاريخ بدء الأجازة مطلوب.",
+      "DURATION_REQUIRED": "مدة الأجازة مطلوبة.",
+      "DURATION_MIN": "يجب أن تكون مدة الأجازة يوم واحد على الأقل.",
+      "DURATION_MAX": "لا يمكن أن تتجاوز مدة الأجازة 30 يوماً.",
+      "OVERLAP": "هناك تداخل في فترات الأجازة لنفس الموظف.",
+      "EXCEEDS_LIMIT": "تم تجاوز الحد الأقصى للإجازات من هذا النوع في هذه السنة (30 يوماً)."
+    }
+  },
+  "QUAL": {
+    "LIST_TITLE": "المؤهلات الدراسية",
+    "SUBTITLE": "إدارة جميع المؤهلات الأكاديمية",
+    "ADD": "إضافة مؤهل",
+    "EDIT": "تعديل المؤهل",
+    "NAME": "اسم المؤهل",
+    "NAME_PLACEHOLDER": "مثال: بكالوريوس، ماجستير...",
+    "TOTAL": "إجمالي المؤهلات",
+    "CREATED_SUCCESS": "تم إضافة المؤهل بنجاح.",
+    "UPDATED_SUCCESS": "تم تحديث المؤهل بنجاح.",
+    "DELETED_SUCCESS": "تم حذف المؤهل بنجاح.",
+    "CONFIRM_DELETE_TEXT": "حذف هذا المؤهل سيؤثر على جميع الموظفين المرتبطين به.",
+    "FORM": {
+      "NAME_REQUIRED": "اسم المؤهل مطلوب.",
+      "NAME_MIN": "يجب أن يكون الاسم حرفين على الأقل."
+    }
+  },
+  "LEAVE_TYPE": {
+    "LIST_TITLE": "أنواع الأجازات",
+    "SUBTITLE": "إدارة جميع فئات الأجازات المتاحة",
+    "ADD": "إضافة نوع أجازة",
+    "EDIT": "تعديل نوع الأجازة",
+    "NAME": "اسم نوع الأجازة",
+    "NAME_PLACEHOLDER": "مثال: سنوية، مرضية، طارئة...",
+    "TOTAL": "إجمالي أنواع الأجازات",
+    "CREATED_SUCCESS": "تم إضافة نوع الأجازة بنجاح.",
+    "UPDATED_SUCCESS": "تم تحديث نوع الأجازة بنجاح.",
+    "DELETED_SUCCESS": "تم حذف نوع الأجازة بنجاح.",
+    "CONFIRM_DELETE_TEXT": "حذف هذا النوع سيؤثر على جميع الأجازات المرتبطة به.",
+    "FORM": {
+      "NAME_REQUIRED": "اسم نوع الأجازة مطلوب.",
+      "NAME_MIN": "يجب أن يكون الاسم حرفين على الأقل."
+    }
+  },
+  "PRINT": {
+    "SHEET_TITLE": "تقرير إجازات الموظف",
+    "GENERATED_ON": "تم إنشاء التقرير في"
+  },
+  "COMMON": {
+    "SAVE": "حفظ",
+    "CANCEL": "إلغاء",
+    "BACK": "رجوع",
+    "NO_DATA": "لا توجد بيانات",
+    "ITEMS_PER_PAGE": "عدد العناصر لكل صفحة:",
+    "CONFIRM_DELETE_TITLE": "هل أنت متأكد؟"
+  }
+}
